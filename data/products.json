@@ -1,0 +1,9 @@
+{
+  "products": [
+    {"sku": "CF01", "name": "Coffee", "price": 3.50, "tax_rate": 0.08},
+    {"sku": "TE01", "name": "Tea", "price": 2.75, "tax_rate": 0.08},
+    {"sku": "SN01", "name": "Snack Bar", "price": 1.99, "tax_rate": 0.05},
+    {"sku": "JU01", "name": "Orange Juice", "price": 4.20, "tax_rate": 0.08},
+    {"sku": "BG01", "name": "Bagel", "price": 2.10, "tax_rate": 0.05}
+  ]
+}
